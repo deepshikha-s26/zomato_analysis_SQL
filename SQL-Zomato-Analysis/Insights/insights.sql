@@ -1,0 +1,27 @@
+-- (1) Creating a database to work on, named zomato_analysis.
+-- (2) Using the database and then creating multiple tables.
+-- (3) Created four tables which are having primary key constraint and the other data types
+-- (4) This is just a structure of table and you can see this by using SELECT * FROM statement.
+-- (5) In the orders table we have inserted foreign key which means it is a primary key in some other table and took the reference from that table
+-- (6) From this select statement we can see the table in which we inserted values.
+-- (7) VIEW is a virtual table, reflects the current data in the base table.
+-- (8) Here ORDER BY is used here to put the data in ascending order and only showing the data up to 6th row.
+-- (9) INDEX is like the index of books.
+-- (10) We've used subquery here.
+-- (11) HAVING clause is always used after GROUP BY clause and it works as WHERE clause.
+-- (12) DELIMITER here is used to replace ; from $$.
+-- (13) Creating stored procedure
+-- (14) Starting the sql statement from here.
+-- (15) END $$ is used to tell that the statement is complete now.
+-- (16) Then again putting the DELIMITER as ;
+-- (17) CAll is used to call the column and insert values in it.
+-- (18) Trigger is automatically executed when the program is run.
+-- (19) All orders are successfully mapped to valid customers and restaurants
+-- (20) Helps identify top spending customers
+-- (21) Helps identify high revenue restaurants
+-- (22) Some customers have NULL order_id, meaning they never placed an order
+-- (23) Helps identify inactive or dormant users
+-- (24) Multiple customers exist in the same city
+-- (25) Helps understand location-based demand patterns
+
+-- CONCLUSION: This is the complete analysis of zomato with its customers, orders, payments and restaurants.

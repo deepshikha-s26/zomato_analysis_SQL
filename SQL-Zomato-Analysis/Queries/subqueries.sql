@@ -1,0 +1,12 @@
+SET autocommit=0;
+UPDATE payments SET payment_status="unsuccessful" WHERE payment_mode= "Cash";
+ROLLBACK;
+SET autocommit=1;
+CREATE VIEW most_purchase AS SELECT * FROM customers WHERE city= "Mumbai";
+SELECT * FROM most_purchase;
+SELECT * FROM orders WHERE order_id= 101 OR total_amount> '300' ORDER BY total_amount ASC LIMIT 6;
+SHOW INDEXES FROM customers;
+SHOW INDEXES FROM orders;
+SELECT customer_id, city FROM customers WHERE city IN (SELECT customer_name FROM customers WHERE city="Mumbai");
+SELECT * FROM orders WHERE total_amount<(SELECT AVG(total_amount) FROM orders);
+SELECT order_id, AVG(total_amount) FROM orders GROUP BY order_id HAVING AVG(total_amount)>500;
